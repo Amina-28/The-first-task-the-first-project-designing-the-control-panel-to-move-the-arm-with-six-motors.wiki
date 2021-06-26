@@ -1,0 +1,2 @@
+Welcome to the The-first-task-the-first-project-designing-the-control-panel-to-move-the-arm-with-six-motors wiki!
+This repository is all about the front end design of the control panel for controlling six motors. This project features the use of languages ​​for web development **(Html-css-JavaScript)**. I gained experience in web development and learned through a self-teaching project
